@@ -45,11 +45,11 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 8%;
+            padding: 15px 8%;
             position: fixed;
             width: 100%;
             top: 0;
-            background-color: rgba(13, 17, 23, 0.9);
+            background-color: rgba(13, 17, 23, 0.95);
             backdrop-filter: blur(10px);
             z-index: 1000;
             border-bottom: 1px solid #30363d;
@@ -65,7 +65,7 @@
 
         .nav-links {
             display: flex;
-            gap: 30px;
+            gap: 25px;
             list-style: none;
             align-items: center;
         }
@@ -103,10 +103,9 @@
             font-size: 1.5rem;
         }
 
-        /* Sections General */
+        /* Sections General - REMOVED MIN-HEIGHT AND REDUCED PADDING */
         section {
-            padding: 120px 8% 50px;
-            min-height: 100vh;
+            padding: 80px 8% 30px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -114,8 +113,8 @@
 
         .section-title {
             color: var(--text-main);
-            font-size: 2.5rem;
-            margin-bottom: 50px;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
             text-align: center;
         }
 
@@ -123,12 +122,14 @@
             color: var(--accent-cyan);
         }
 
-        /* Hero Section */
+        /* Hero Section - Kept full height just for the first screen */
         #home {
             flex-direction: row;
             align-items: center;
             justify-content: space-between;
-            gap: 50px;
+            gap: 30px;
+            min-height: 100vh; 
+            padding-top: 100px;
         }
 
         .hero-content {
@@ -137,15 +138,15 @@
 
         .hero-content h2 {
             color: var(--accent-cyan);
-            font-size: 1.5rem;
-            margin-bottom: 10px;
+            font-size: 1.4rem;
+            margin-bottom: 8px;
         }
 
         .hero-content h1 {
             color: var(--text-main);
-            font-size: 4rem;
+            font-size: 3.5rem;
             line-height: 1.1;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
         }
 
         .hero-content h1 span {
@@ -154,7 +155,7 @@
 
         .hero-content p {
             font-size: 1.1rem;
-            margin-bottom: 30px;
+            margin-bottom: 25px;
             max-width: 600px;
         }
 
@@ -165,7 +166,7 @@
         }
 
         .btn {
-            padding: 12px 28px;
+            padding: 10px 24px;
             border-radius: 30px;
             text-decoration: none;
             font-weight: 600;
@@ -202,18 +203,18 @@
         }
 
         .image-container {
-            width: 400px;
-            height: 400px;
+            width: 350px;
+            height: 350px;
             border-radius: 50%;
             overflow: hidden;
-            box-shadow: 0 0 50px rgba(0, 210, 255, 0.2);
+            box-shadow: 0 0 40px rgba(0, 210, 255, 0.2);
             border: 4px solid #1f2937;
             transition: transform 0.5s ease;
         }
 
         .image-container:hover {
             transform: scale(1.02);
-            box-shadow: 0 0 60px rgba(0, 210, 255, 0.4);
+            box-shadow: 0 0 50px rgba(0, 210, 255, 0.4);
         }
 
         .image-container img {
@@ -227,23 +228,23 @@
             max-width: 800px;
             margin: 0 auto;
             text-align: center;
-            font-size: 1.2rem;
-            line-height: 1.8;
+            font-size: 1.1rem;
+            line-height: 1.6;
         }
 
         /* Skills */
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
             max-width: 1000px;
             margin: 0 auto;
         }
 
         .skill-category {
             background: var(--bg-card);
-            padding: 30px;
-            border-radius: 15px;
+            padding: 20px;
+            border-radius: 12px;
             border: 1px solid #30363d;
             transition: transform 0.3s ease, border-color 0.3s ease;
         }
@@ -255,7 +256,8 @@
 
         .skill-category h3 {
             color: var(--accent-cyan);
-            margin-bottom: 20px;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
         }
 
         .skill-category ul {
@@ -263,33 +265,34 @@
         }
 
         .skill-category ul li {
-            margin-bottom: 10px;
+            margin-bottom: 6px;
             color: var(--text-main);
             display: flex;
             align-items: center;
+            font-size: 0.95rem;
         }
 
         .skill-category ul li::before {
             content: "▹";
             color: var(--accent-cyan);
-            margin-right: 10px;
-            font-size: 1.2rem;
+            margin-right: 8px;
+            font-size: 1.1rem;
         }
 
         /* Projects */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 40px;
-            max-width: 1200px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
             margin: 0 auto;
         }
 
         .project-card {
             background-color: var(--bg-card);
             border: 1px solid #30363d;
-            border-radius: 16px;
-            padding: 30px;
+            border-radius: 12px;
+            padding: 20px;
             transition: transform 0.3s ease, border-color 0.3s ease;
             display: flex;
             flex-direction: column;
@@ -302,53 +305,53 @@
 
         .project-card h3 {
             color: var(--text-main);
-            font-size: 1.5rem;
-            margin-bottom: 15px;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
         }
 
         .tech-stack {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 20px;
+            gap: 8px;
+            margin-bottom: 12px;
         }
 
         .tech-stack span {
             background-color: rgba(0, 210, 255, 0.1);
             color: var(--accent-cyan);
-            padding: 5px 12px;
+            padding: 4px 10px;
             border-radius: 20px;
-            font-size: 0.85rem;
+            font-size: 0.75rem;
             font-weight: 600;
         }
 
         .project-details {
             padding-left: 20px;
-            margin-bottom: 25px;
-            font-size: 0.95rem;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
             flex-grow: 1; 
         }
 
         .project-details li {
-            margin-bottom: 10px;
+            margin-bottom: 6px;
         }
 
         .project-links {
             display: flex;
-            gap: 15px;
+            gap: 12px;
             margin-top: auto;
         }
 
         /* Footer */
         footer {
             text-align: center;
-            padding: 30px;
+            padding: 15px;
             border-top: 1px solid #30363d;
-            margin-top: 50px;
+            margin-top: 20px;
         }
 
         footer p {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
 
         /* Responsive Design */
@@ -356,17 +359,18 @@
             #home {
                 flex-direction: column-reverse;
                 text-align: center;
-                padding-top: 150px;
+                padding-top: 100px;
+                min-height: auto;
             }
             .hero-buttons {
                 justify-content: center;
             }
             .hero-content h1 {
-                font-size: 3rem;
+                font-size: 2.5rem;
             }
             .image-container {
-                width: 250px;
-                height: 250px;
+                width: 220px;
+                height: 220px;
             }
             
             /* Mobile Nav Logic */
@@ -375,14 +379,14 @@
             }
             .nav-links {
                 position: absolute;
-                top: 70px;
+                top: 60px;
                 right: -100%;
                 flex-direction: column;
-                background-color: var(--bg-card);
+                background-color: rgba(22, 27, 34, 0.98);
                 width: 100%;
                 text-align: center;
                 transition: 0.3s;
-                padding: 20px 0;
+                padding: 15px 0;
                 border-bottom: 1px solid #30363d;
             }
             .nav-links.active {
@@ -401,7 +405,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="mailto:shreyashkotwal09@gmail.com" class="btn-talk">Let's Talk</a></li>
+            <li><a href="mailto:shreyashkotwal08@gmail.com" class="btn-talk">Let's Talk</a></li>
         </ul>
     </nav>
 
@@ -414,6 +418,7 @@
             <div class="hero-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
                 <a href="https://www.linkedin.com/in/shreyash-kotwal/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+                <a href="mailto:shreyashkotwal08@gmail.com" class="btn btn-secondary">Email Me</a>
             </div>
         </div>
         <div class="hero-image">
